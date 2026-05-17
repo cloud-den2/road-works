@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main__content">
+    <div class="traffic-light">
+      <div id="green" class="light"></div>
+      <div id="red" class="light active"></div>
+    </div>
+
+    <div class="zebra">
+      <div class="white"></div>
+      <div class="black"></div>
+      <div class="white"></div>
+      <div class="black"></div>
+      <div class="white"></div>
+      <div class="black"></div>
+      <div class="white"></div>
+      <div class="black"></div>
+      <div class="white"></div>
+      <div class="black"></div>
+    </div>
+
+    <button class="open-btn">Идти</button>
+  </div>
+
+  <div class="container">
+    <div class="modal">
+      <div class="modal__header">
+        <span>Logo</span>
+        <img src="https://img.icons8.com/ios/50/000000/multiply.png" alt="close">
+      </div>
+
+      <form class="modal__form">
+        <label>
+          <input type="radio" name="direction" value="up">
+          Вверх
+        </label>
+
+        <label>
+          <input type="radio" name="direction" value="down">
+          Вниз
+        </label>
+
+        <button class="modal__btn" disabled>Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
